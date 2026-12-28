@@ -1,0 +1,30 @@
+# Builds and tests every change, and offers the ROMs for download.
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install the tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y make gcc-arm-none-eabi libnewlib-arm-none-eabi python3-numpy python3-pil cmake
+      - name: Build the examples
+        run: make
+      - name: Test
+        run: make check
+      - name: Start a new game
+        run: |
+          python3 tools/newgame.py ../mygame --seed 5
+          make -C ../mygame
+      - uses: actions/upload-artifact@v7
+        with:
+          name: roms
+          path: build/f*.gba

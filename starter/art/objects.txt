@@ -1,0 +1,6 @@
+# name   picture     height in texels
+oak      oak.png     13
+pine     pine.png    17
+bush     bush.png    4
+star     star.png    6
+ghost    ghost.png   12

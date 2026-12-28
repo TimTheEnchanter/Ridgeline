@@ -1,0 +1,13 @@
+#define MOD_EXPLORE	0
+#define MOD_BATTLE	1
+#define SFX_FIRE	10
+#define SFX_BLAST	11
+#define SFX_CRUMBLE	12
+#define SFX_THROW	13
+#define SFX_SPLASH	14
+#define SFX_POP	15
+#define SFX_STEP	16
+#define SFX_GROWL	17
+#define MSL_NSONGS	2
+#define MSL_NSAMPS	18
+#define MSL_BANKSIZE	20

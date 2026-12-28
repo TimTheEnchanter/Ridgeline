@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The build runs on Linux, also when the files were fetched on Windows.
+*.sh  text eol=lf
+*.mk  text eol=lf
+*.py  text eol=lf
+*.s   text eol=lf
+*.txt text eol=lf
+Makefile text eol=lf
+*.png binary
+*.bin binary

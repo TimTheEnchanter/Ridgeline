@@ -1,0 +1,21 @@
+# name, picture, height in texels
+oak             oak.png             13
+pine            pine.png            17
+bush            bush.png            4
+balloon         balloon.png         20
+golem_front_a   golem_front_a.png   11
+golem_front_b   golem_front_b.png   11
+golem_front_c   golem_front_c.png   11
+golem_side_a    golem_side_a.png    11
+golem_side_b    golem_side_b.png    11
+golem_side_c    golem_side_c.png    11
+golem_back_a    golem_back_a.png    11
+golem_back_b    golem_back_b.png    11
+golem_back_c    golem_back_c.png    11
+rock            rock.png            2.5
+fire_a          fire_a.png          2.5
+fire_b          fire_b.png          2.5
+burst_a         burst_a.png         16
+burst_b         burst_b.png         16
+burst_c         burst_c.png         16
+burst_d         burst_d.png         16
